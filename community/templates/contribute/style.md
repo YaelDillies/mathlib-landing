@@ -42,6 +42,15 @@ easier to read, especially on a small screen or in a small window.
 If you are editing with VS Code, there is a visual marker which
 will indicate a 100 character limit.
 
+### Declaration length
+
+Proofs, definitions, and other commands should be kept short: a hard limit of
+200 lines is enforced by a linter, but the ideal is considerably shorter still,
+and proofs of more than 50 lines are likely to be queried during the review
+process. Splitting one long proof into several shorter ones, by splitting off
+individual steps as self-contained lemmas, improves compilation time and often
+also makes it easier to re-use code elsewhere.
+
 ### Module headers
 
 The file header should contain copyright information, a list of all
