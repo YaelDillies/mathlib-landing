@@ -45,10 +45,11 @@ will indicate a 100 character limit.
 ### Declaration length
 
 Proofs, definitions, and other commands should be kept short: splitting one long proof into
-several shorter ones, by splitting off individual steps as self-contained lemmas, improves
-compilation time and often also makes it easier to re-use code elsewhere. A hard limit of 200
-lines is enforced by a linter, but the ideal is considerably shorter still, and PR reviewers will
-probably raise questions about any proofs of more than 30 lines or so.
+several shorter ones improves compilation time and often also makes it easier to re-use code
+elsewhere. Rather than splitting proofs arbitrarily, try to find natural splitting points, so that
+the individual steps are reasonably self-contained statements. A hard limit of 200 non-comment 
+lines is enforced by a linter, but the ideal length is considerably shorter still, and PR 
+reviewers will probably raise questions about any proofs of more than 30 lines or so.
 
 (Note that comments do not count towards line-length limits, and if you have a long proof that
 can't be usefully split up, please add some inline comments to explain the argument.)
