@@ -7,11 +7,10 @@ We are using the following convention for writing pull request titles and descri
 The PR title will become the first line of the commit message. It should have the following format:
 
 ```markdown
-  Title:
   <type>(<optional-scope>): <subject>
 ```
 
-The PR description, before any `---`, will be appended to the commit message when the PR is merged. It should have the following format:
+The PR description contains two parts, separated by `---`. Only the first part will be appended to the commit message when the PR is merged. The description should have the following format:
 ```markdown
   <body>
   <NEWLINE>
