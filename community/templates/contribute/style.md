@@ -504,7 +504,8 @@ theorem mul_inv_cancel_left' [hG : Group G] (a b : G) : a * (a⁻¹ * b) = b := 
 Typeclass inference finds instance arguments without needing their names.
 If a proof needs to refer to an instance explicitly,
 use `‹Group G›` or `inferInstance` rather than naming it.
-Only name an instance argument when the name is actually needed.
+This unclutters type signatures and
+avoids having to think about how to name the instances.
 
 ### Anonymous functions
 
